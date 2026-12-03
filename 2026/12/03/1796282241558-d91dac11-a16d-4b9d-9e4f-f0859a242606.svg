@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="1190" viewBox="0 0 750 1190" role="img" aria-labelledby="mixflow-title mixflow-desc">
+<title id="mixflow-title">一轮 Mix RL，数据怎样汇合</title>
+<desc id="mixflow-desc">教学示意：32个问题包含数学16个、代码8个、指令遵循8个。同一个模型对每题生成4条轨迹，共128条；各任务分别使用答案核对、代码测试与指令规则评分。32个题组各自比较同题4条轨迹，不跨题排名。汇总损失后更新共享参数。14秒依序高亮不代表实际训练耗时。</desc>
+<g font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"><rect x="0" y="0" width="750" height="1190" rx="0" fill="#F7F4ED"/>
+<text x="38" y="67" font-size="44" font-weight="700" fill="#173444" text-anchor="start">一轮 Mix RL，</text>
+<text x="38" y="122" font-size="44" font-weight="700" fill="#173444" text-anchor="start">数据怎样汇合</text>
+<rect x="34" y="164" width="682" height="150" rx="20" fill="#FFFEFA" stroke="#D9DDD6" stroke-width="2"/>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.18;0.20;1" dur="14s" begin="0s" repeatCount="indefinite"/><rect x="34" y="164" width="682" height="150" rx="20" fill="none" stroke="#173444" stroke-width="4"/></g>
+<circle cx="72" cy="208" r="22" fill="#E9EDE5"/>
+<text x="72" y="219" font-size="29" font-weight="650" fill="#173444" text-anchor="middle">1</text>
+<text x="109" y="220" font-size="34" font-weight="650" fill="#173444" text-anchor="start">32 个问题，来自不同任务</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.18;0.20;1" dur="14s" begin="0s" repeatCount="indefinite"/><circle cx="72" cy="208" r="22" fill="#173444"/><text x="72" y="219" font-size="29" font-weight="650" fill="#FFFFFF" text-anchor="middle">1</text></g>
+<rect x="55" y="239" width="206" height="49" rx="11" fill="#E7F1E9"/>
+<text x="158" y="274" font-size="32" font-weight="650" fill="#147D73" text-anchor="middle">数学 16</text>
+<rect x="272" y="239" width="206" height="49" rx="11" fill="#E8EDF5"/>
+<text x="375" y="274" font-size="32" font-weight="650" fill="#3E6BA7" text-anchor="middle">代码 8</text>
+<rect x="489" y="239" width="206" height="49" rx="11" fill="#F4EBDD"/>
+<text x="592" y="274" font-size="32" font-weight="650" fill="#C18438" text-anchor="middle">指令遵循 8</text>
+<line x1="375" y1="324" x2="375" y2="342" stroke="#AAB6B1" stroke-width="3"/>
+<path d="M367 334 L375 342 L383 334" fill="none" stroke="#AAB6B1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="34" y="352" width="682" height="135" rx="20" fill="#FFFEFA" stroke="#D9DDD6" stroke-width="2"/>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.20;0.22;0.35;0.37;1" dur="14s" begin="0s" repeatCount="indefinite"/><rect x="34" y="352" width="682" height="135" rx="20" fill="none" stroke="#173444" stroke-width="4"/></g>
+<circle cx="72" cy="396" r="22" fill="#E9EDE5"/>
+<text x="72" y="407" font-size="29" font-weight="650" fill="#173444" text-anchor="middle">2</text>
+<text x="109" y="408" font-size="34" font-weight="650" fill="#173444" text-anchor="start">同一模型 · 每题生成 4 次</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.20;0.22;0.35;0.37;1" dur="14s" begin="0s" repeatCount="indefinite"/><circle cx="72" cy="396" r="22" fill="#173444"/><text x="72" y="407" font-size="29" font-weight="650" fill="#FFFFFF" text-anchor="middle">2</text></g>
+<text x="375" y="454" font-size="36" font-weight="550" fill="#173444" text-anchor="middle">32 个问题 → 128 条轨迹</text>
+<line x1="375" y1="497" x2="375" y2="515" stroke="#AAB6B1" stroke-width="3"/>
+<path d="M367 507 L375 515 L383 507" fill="none" stroke="#AAB6B1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="34" y="525" width="682" height="157" rx="20" fill="#FFFEFA" stroke="#D9DDD6" stroke-width="2"/>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.37;0.39;0.55;0.57;1" dur="14s" begin="0s" repeatCount="indefinite"/><rect x="34" y="525" width="682" height="157" rx="20" fill="none" stroke="#173444" stroke-width="4"/></g>
+<circle cx="72" cy="569" r="22" fill="#E9EDE5"/>
+<text x="72" y="580" font-size="29" font-weight="650" fill="#173444" text-anchor="middle">3</text>
+<text x="109" y="581" font-size="34" font-weight="650" fill="#173444" text-anchor="start">按任务评分</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.37;0.39;0.55;0.57;1" dur="14s" begin="0s" repeatCount="indefinite"/><circle cx="72" cy="569" r="22" fill="#173444"/><text x="72" y="580" font-size="29" font-weight="650" fill="#FFFFFF" text-anchor="middle">3</text></g>
+<rect x="55" y="604" width="206" height="50" rx="11" fill="#E7F1E9"/>
+<text x="158" y="639" font-size="32" font-weight="550" fill="#147D73" text-anchor="middle">数学答案核对</text>
+<rect x="272" y="604" width="206" height="50" rx="11" fill="#E8EDF5"/>
+<text x="375" y="639" font-size="32" font-weight="550" fill="#3E6BA7" text-anchor="middle">代码测试</text>
+<rect x="489" y="604" width="206" height="50" rx="11" fill="#F4EBDD"/>
+<text x="592" y="639" font-size="32" font-weight="550" fill="#C18438" text-anchor="middle">指令规则</text>
+<line x1="375" y1="692" x2="375" y2="710" stroke="#AAB6B1" stroke-width="3"/>
+<path d="M367 702 L375 710 L383 702" fill="none" stroke="#AAB6B1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="34" y="720" width="682" height="190" rx="20" fill="#FFFEFA" stroke="#D9DDD6" stroke-width="2"/>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.57;0.59;0.75;0.77;1" dur="14s" begin="0s" repeatCount="indefinite"/><rect x="34" y="720" width="682" height="190" rx="20" fill="none" stroke="#173444" stroke-width="4"/></g>
+<circle cx="72" cy="764" r="22" fill="#E9EDE5"/>
+<text x="72" y="775" font-size="29" font-weight="650" fill="#173444" text-anchor="middle">4</text>
+<text x="109" y="776" font-size="34" font-weight="650" fill="#173444" text-anchor="start">32 个题组，各自比较</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.57;0.59;0.75;0.77;1" dur="14s" begin="0s" repeatCount="indefinite"/><circle cx="72" cy="764" r="22" fill="#173444"/><text x="72" y="775" font-size="29" font-weight="650" fill="#FFFFFF" text-anchor="middle">4</text></g>
+<text x="375" y="827" font-size="33" font-weight="500" fill="#173444" text-anchor="middle">每组只比较同题的 4 条轨迹</text>
+<rect x="132" y="848" width="486" height="42" rx="10" fill="#E9EDE5"/>
+<text x="375" y="879" font-size="32" font-weight="600" fill="#173444" text-anchor="middle">混合 batch，也不跨题排名</text>
+<line x1="375" y1="920" x2="375" y2="938" stroke="#AAB6B1" stroke-width="3"/>
+<path d="M367 930 L375 938 L383 930" fill="none" stroke="#AAB6B1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="34" y="948" width="682" height="135" rx="20" fill="#FFFEFA" stroke="#D9DDD6" stroke-width="2"/>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.77;0.79;0.96;0.985;1" dur="14s" begin="0s" repeatCount="indefinite"/><rect x="34" y="948" width="682" height="135" rx="20" fill="none" stroke="#173444" stroke-width="4"/></g>
+<circle cx="72" cy="992" r="22" fill="#E9EDE5"/>
+<text x="72" y="1003" font-size="29" font-weight="650" fill="#173444" text-anchor="middle">5</text>
+<text x="109" y="1004" font-size="34" font-weight="650" fill="#173444" text-anchor="start">汇总训练损失</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.77;0.79;0.96;0.985;1" dur="14s" begin="0s" repeatCount="indefinite"/><circle cx="72" cy="992" r="22" fill="#173444"/><text x="72" y="1003" font-size="29" font-weight="650" fill="#FFFFFF" text-anchor="middle">5</text></g>
+<text x="375" y="1050" font-size="36" font-weight="550" fill="#173444" text-anchor="middle">更新同一组共享参数</text>
+<line x1="38" y1="1118" x2="712" y2="1118" stroke="#D9DDD6" stroke-width="2"/>
+<text x="375" y="1160" font-size="30" font-weight="400" fill="#586974" text-anchor="middle">教学示意，数字不代表论文配置。</text>
+</g>
+</svg>
